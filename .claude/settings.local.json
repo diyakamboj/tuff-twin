@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Process | Where-Object {$_.Id -eq 12132})",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/api/health-navigator/chat\" -Method OPTIONS -TimeoutSec 5; \"api OK: $\\($r.StatusCode\\)\" } catch { \"api error: $\\($_.Exception.Message\\)\" })"
+    ]
+  }
+}

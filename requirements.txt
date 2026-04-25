@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+anthropic
+openai
+langchain
+langgraph
+chromadb
+instructor
+pydantic
+httpx
+python-dotenv
